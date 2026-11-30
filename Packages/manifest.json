@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "com.unity.ugui": "1.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.ui": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.uielements": "1.0.0",
+    "com.unity.modules.animation": "1.0.0",
+    "com.unity.modules.screencapture": "1.0.0",
+    "com.unity.textmeshpro": "file:com.unity.textmeshpro-3.0.8.tgz",
+    "com.unity.xr.interaction.toolkit": "file:com.unity.xr.interaction.toolkit-3.4.1.tgz",
+    "com.unity.xr.management": "4.4.1",
+    "com.unity.xr.mock-hmd": "1.5.0-exp.3",
+    "com.unity.xr.openxr": "1.9.1",
+    "com.unity.inputsystem": "1.8.2",
+    "com.unity.modules.xr": "1.0.0",
+    "com.unity.shadergraph": "file:com.unity.shadergraph-14.0.11.tgz",
+    "com.unity.searcher": "file:com.unity.searcher-4.9.2.tgz",
+    "com.unity.render-pipelines.core": "file:com.unity.render-pipelines.core-14.0.11.tgz"
+  }
+}
